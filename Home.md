@@ -11,10 +11,11 @@ Mulți sunt în căutare de chirii, iar în zilele noastre, cea mai ușoară mod
 Aplicația oferă la dispoziția utilizatorului mai multe servicii în dependență de categoria din care fac parte:
 * Utilizatorii care caută un loc în care să-și petreacă vacanța au posibilitatea caute o locuință
 * Accesând butonul **Become a host**, din antetul site-ului, utilizatorul își poate da locuința spre închiriere completând un formular.
-* Accesând butonul **Login**, utilizatorul se poate loga pe pagină, prin adăugarea numelui de utilizator și a parolei
+* Accesând butonul **Log In**, utilizatorul se poate loga pe pagină, prin adăugarea numelui de utilizator și a parolei
 * În cazul în care, vizitatorul paginii nu are un cont făcut, acesta trebuie să se înregistreze accesând butonul **Sign Up**.
-* Imediat ce utilizatorul s-a logat, acesta își poate vizualiza și edita detaliile cu privire la profilul lui, accesând 
-
-
+* Imediat ce utilizatorul s-a logat, acesta își poate vizualiza și edita detaliile cu privire la profilul lui, accesând butonul **User details**.
+* Dacă utilizatorul dorește să părăsească pagina, acesta se va putea deconecta accesând butonul **Log Out**.
+* În partea stângă a navbarului, se află un buton de **Home**, care va direcționa utilizatorul către pagina de acasă a site-ului.
+În partea de jos a site-ului este prezentată echipa care a ajutat la crearea aplicației.
 
 
