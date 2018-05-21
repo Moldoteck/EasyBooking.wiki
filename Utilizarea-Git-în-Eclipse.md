@@ -5,7 +5,7 @@ Exemple de sisteme de versionare: SVN, Git, Mercurial.
 
 [A Visual Guide to Version Control](http://betterexplained.com/articles/a-visual-guide-to-version-control/)
 
-[Tutorial Git](http://git-scm.com/docs/gittutorial) - http://git-scm.com/docs/gittutorial
+[Tutorial Git](http://git-scm.com/docs/gittutorial)
 # Utilizarea Git în Eclipse
 ## Adăugarea unui proiect sub controlul versiunilor
 click dreapta pe proiect ➜ Team ➜ Share project... (➜ Git ➜ Next) ➜ bifați opțiunea Use or create repository in parent project or folder ➜ click pe proiect ➜ Create Repository ➜ Finish.
