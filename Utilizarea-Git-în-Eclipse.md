@@ -2,7 +2,9 @@ Un sistem de versionare reprezintă o modalitate de a gestiona versiunile fișie
 Exemple de sisteme de versionare: SVN, Git, Mercurial.
 ## Link-uri utile:
 [An introduction to version control](http://guides.beanstalkapp.com/version-control/intro-to-version-control.html)
+
 [A Visual Guide to Version Control](http://betterexplained.com/articles/a-visual-guide-to-version-control/)
+
 [Tutorial Git](http://git-scm.com/docs/gittutorial) - http://git-scm.com/docs/gittutorial
 # Utilizarea Git în Eclipse
 ## Adăugarea unui proiect sub controlul versiunilor
